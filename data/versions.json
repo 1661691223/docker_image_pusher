@@ -8297,6 +8297,60 @@
       "platform": "",
       "build_time": "2026-10-08T15:31:02Z",
       "run_id": "37792892434"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "dev-beam-sm120",
+      "platform": "",
+      "build_time": "2026-12-04T16:26:23Z",
+      "run_id": "47365177743"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "dev-cu13-glm53-flash-agentx",
+      "platform": "",
+      "build_time": "2026-12-04T16:26:23Z",
+      "run_id": "47365177743"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "dev-glm53-flash-agentx",
+      "platform": "",
+      "build_time": "2026-12-04T16:26:23Z",
+      "run_id": "47365177743"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "dev-e2ec302-20261202-cu13-arm64",
+      "platform": "",
+      "build_time": "2026-12-04T16:26:23Z",
+      "run_id": "47365177743"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "nightly-dev-cu13-20261202-0361759a",
+      "platform": "",
+      "build_time": "2026-12-04T16:26:23Z",
+      "run_id": "47365177743"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "vllm",
+      "name": "vllm-openai",
+      "tag": "v0.34.0",
+      "platform": "",
+      "build_time": "2026-12-04T08:17:48Z",
+      "run_id": "47277466364"
     }
   ],
   "last_updated": "2026-09-14T09:59:54Z"
