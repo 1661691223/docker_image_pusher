@@ -124,5 +124,14 @@
     "platform": "",
     "build_time": "2026-10-04T02:45:43Z",
     "run_id": "37171180623"
+  },
+  {
+    "registry": "registry.cn-hangzhou.aliyuncs.com",
+    "namespace": "vllm",
+    "name": "vllm-openai",
+    "tag": "v0.34.0",
+    "platform": "",
+    "build_time": "2026-12-04T08:17:48Z",
+    "run_id": "47277466364"
   }
 ]
