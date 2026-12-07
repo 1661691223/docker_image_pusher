@@ -8351,6 +8351,60 @@
       "platform": "",
       "build_time": "2026-12-04T08:17:48Z",
       "run_id": "47277466364"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "nightly-dev-cu13-20261207-11249fb5",
+      "platform": "",
+      "build_time": "2026-12-07T09:59:15Z",
+      "run_id": "47780386056"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "nightly-dev-20261207-11249fb5",
+      "platform": "",
+      "build_time": "2026-12-07T09:59:15Z",
+      "run_id": "47780386056"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "nightly-dev-cu13-20261206-291fbfcc",
+      "platform": "",
+      "build_time": "2026-12-07T09:59:15Z",
+      "run_id": "47780386056"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "nightly-dev-20261206-291fbfcc",
+      "platform": "",
+      "build_time": "2026-12-07T09:59:15Z",
+      "run_id": "47780386056"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "nightly-dev-cu13-20261205-bba82113",
+      "platform": "",
+      "build_time": "2026-12-07T09:59:15Z",
+      "run_id": "47780386056"
+    },
+    {
+      "registry": "registry.cn-hangzhou.aliyuncs.com",
+      "namespace": "lmsysorg",
+      "name": "sglang",
+      "tag": "nightly-dev-20261205-bba82113",
+      "platform": "",
+      "build_time": "2026-12-07T09:59:15Z",
+      "run_id": "47780386056"
     }
   ],
   "last_updated": "2026-09-14T09:59:54Z"
